@@ -8,7 +8,7 @@ site_name: "Excelsior Fencing Club"
 title: "Excelsior Fencing Club"
 ---
 
-# Important Dates (2026/2027)
+# Important Dates (2027)
 
 {% include_relative News/Club_times_intro_and_rec.md %}
 
@@ -16,4 +16,4 @@ title: "Excelsior Fencing Club"
 
 ## Holidays
 
-{% include_relative News/2026/holidays.md %}
+{% include_relative News/2027/holidays.md %}
