@@ -10,6 +10,11 @@ title: Excelsior Fencing Club News
 
 # News archive
 
+[link](News/2026/12/02/)
+{% include_relative News/2026/12/02/content.md %}
+
+---
+
 [link](News/2026/10/10/)
 {% include_relative News/2026/10/10/content.md %}
 
