@@ -28,7 +28,14 @@ Associate membership in the Ontario Fencing Association is included in the progr
 
 ## Equipment
 
-The club provides all equipment for the intro class. Beyond this time, fencers are expected to start to purchase their own equipment (coaches can help with this).
+No need to purchase equipment before getting started! Excelsior Fencing Club provides all the necessary fencing equipment throughout the Intro to Fencing program.
+
+**Included in the Intro to Fencing program fee, each participant will receive:**
+
+- 1 two-prong body cord
+- 1 head wire
+
+As you progress beyond the introductory program, you'll be encouraged to gradually acquire your own fencing equipment. Our coaches will be happy to guide you through the process and help you choose the right gear for your needs.
 
 ## Expectations
 
