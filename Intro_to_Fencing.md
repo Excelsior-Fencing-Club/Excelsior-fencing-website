@@ -12,11 +12,19 @@ title: "Excelsior Fencing Club"
 
 ## Description
 
-This program introduces people to the sport of competitive fencing and teaches fundamental skills, etiquette and provides the foundation necessary to enable you to transition into our other programs.
+Ready to discover the exciting sport of competitive fencing? Excelsior Fencing Club's Intro to Fencing program is designed for beginners who want to learn the sport, develop new skills, and experience the thrill of fencing.
 
-## Term and commitment
+Throughout the program, participants will learn the fundamentals of fencing, including basic techniques, footwork, strategy, rules, and etiquette. With guidance from our coaches, you'll develop coordination, confidence, discipline, and a strong foundation to continue your fencing journey.
 
-6 week program, after which fencers will transition into the Development program. Fencers may join the program at the start of any month if there is space. Members of our “Intro to Fencing” program will be invited to attend open fencing sessions on other nights once the coaches feel they are ready.
+Whether you're stepping onto the piste for the first time or looking to explore a new sport, this is where your fencing journey begins!
+
+## Term and Commitment
+
+The Intro to Fencing program is a **6-week introductory program** designed to prepare participants for progression into our Development Program.
+
+New participants may join at the beginning of any month, subject to availability.
+
+As participants develop their skills and demonstrate readiness, coaches may invite them to attend open fencing sessions on additional training nights. This provides an opportunity to gain more experience, build confidence, and gradually become part of the wider Excelsior fencing community.
 
 ## Cost
 
