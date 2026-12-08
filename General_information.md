@@ -19,7 +19,7 @@ More information about the programs we offer:
   </tr>
   <tr>
     <td style="border: 1px solid #666 !important; padding: 5px 10px;"><a href="Intro_to_Fencing.html">Introductory program</a></td>
-    <td style="border: 1px solid #666 !important; padding: 5px 10px;">$200/class (when available)</td>
+    <td style="border: 1px solid #666 !important; padding: 5px 10px;">$270/class (when available)</td>
   </tr>
   <tr>
     <td style="border: 1px solid #666 !important; padding: 5px 10px;"><a href="Development_and_Recreation.html">Development and Recreation program</a></td>
